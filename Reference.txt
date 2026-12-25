@@ -1,0 +1,43 @@
+References
+
+Dataset
+
+Title: Animal Image Dataset (90 Different Animals)
+Author: Sourav Banerjee
+Platform: Kaggle
+License: Other (specified in description; compiled from Google Images for educational use)
+
+Dataset URL:
+https://www.kaggle.com/datasets/iamsouravbanerjee/animal-image-dataset-90-different-animals
+
+Library Documentation
+
+Python
+https://docs.python.org/3/
+
+NumPy
+https://numpy.org/doc/
+
+Pandas
+https://pandas.pydata.org/docs/
+
+Matplotlib
+https://matplotlib.org/stable/
+
+Seaborn
+https://seaborn.pydata.org/
+
+Scikit-learn
+https://scikit-learn.org/stable/
+
+Pillow
+https://pillow.readthedocs.io/
+
+PyTorch
+https://pytorch.org/docs/stable/
+
+Torchvision
+https://pytorch.org/vision/stable/
+
+Jupyter Notebook
+https://jupyter-notebook.readthedocs.io/
